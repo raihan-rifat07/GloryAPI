@@ -116,7 +116,7 @@ if (setting('max_concurrent_matches', null) === null) setSetting('max_concurrent
 if (setting('match_idle_timeout', null) === null) setSetting('match_idle_timeout', 22);
 if (setting('match_search_timeout', null) === null) setSetting('match_search_timeout', 30);
 if (setting('token_cache_ttl', null) === null) setSetting('token_cache_ttl', 3600);
-if (setting('signup_credits', null) === null) setSetting('signup_credits', 0);
+if (setting('signup_credits', null) === null) setSetting('signup_credits', 4);
 if (setting('launch_cooldown_seconds', null) === null) setSetting('launch_cooldown_seconds', 60);
 if (setting('proxies', null) === null) setSetting('proxies', 0);
 
